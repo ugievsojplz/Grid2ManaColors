@@ -1,0 +1,25 @@
+name: Package and release
+
+# Runs when an annotated version tag is pushed, e.g.  git tag -a 0.4.1 -m "0.4.1" && git push origin 0.4.1
+on:
+  push:
+    tags:
+      - "*"
+
+permissions:
+  contents: write # lets the packager create the GitHub release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      CF_API_KEY: ${{ secrets.CF_API_KEY }} # CurseForge API token (repo secret); upload is skipped if unset
+      GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }} # built in, used for the GitHub release
+    steps:
+      - name: Clone project
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # full history and tags, for the packager's version and changelog
+
+      - name: Package and release
+        uses: BigWigsMods/packager@v2

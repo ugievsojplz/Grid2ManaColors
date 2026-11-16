@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Grid2 Mana Colors
 ## Notes: Colours Grid2's mana bars by how much mana is left, so you can see at a glance who is running low. Settings in Options > AddOns > Grid2 Mana Colors, or /g2mc.
-## Version: 0.4.0
+## Version: @project-version@
 ## Dependencies: Grid2
 ## X-License: MIT
 ## SavedVariables: Grid2ManaColorsDB
