@@ -6,3 +6,6 @@ manual-changelog:
 
 ignore:
   - README.md
+
+required-dependencies:
+  - grid2
