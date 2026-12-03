@@ -5,6 +5,7 @@
 ## Dependencies: Grid2
 ## X-License: MIT
 ## X-Curse-Project-ID: 1811258
+## X-Website: https://www.curseforge.com/wow/addons/grid2-mana-colors
 ## SavedVariables: Grid2ManaColorsDB
 
 Core.lua

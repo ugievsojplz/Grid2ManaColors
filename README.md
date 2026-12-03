@@ -2,6 +2,8 @@
 
 A small plugin for [Grid2](https://www.curseforge.com/wow/addons/grid2) that colours each mana bar by how much mana is left, so you can see at a glance who in your group is running low.
 
+**Download:** [Grid2 Mana Colors on CurseForge](https://www.curseforge.com/wow/addons/grid2-mana-colors). Bugs and ideas: [GitHub issues](https://github.com/ugievsojplz/Grid2ManaColors/issues).
+
 - **Works in combat.** The colour is worked out by the game client from the unit's mana percentage, so it keeps updating while combat values are restricted.
 - **Only affects mana users.** Warriors, rogues and druids in bear or cat form keep Grid2's normal rage and energy colours.
 - **Up to six colour stops.** Each stop has an on/off switch, a mana percentage and a colour. The defaults are blue at 90%, green at 60%, orange at 30% and red at 15%, with two spare stops (teal, purple) turned off.
